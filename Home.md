@@ -16,6 +16,10 @@ Python bindings
 
 `pip install python-vlc`
 
+Python Disco Qt
+
+`sudo apt-get install python-pyqt5`
+
 #pi configuration
 
 enable in the pi configuration i2c communication
