@@ -9,8 +9,9 @@ https://github.com/pimoroni/vl53l1x-python
 `sudo pip install vl53l1x`
 
 Python bus control
+
 `sudo pip install smbus2`
 
-#pi configfuration
+#pi configuration
 
 enable in the pi configuration i2c communication
