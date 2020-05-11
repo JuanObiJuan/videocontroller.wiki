@@ -12,6 +12,9 @@ Python bus control
 
 `sudo pip install smbus2`
 
+Python bindings
+`pip install python-vlc`
+
 #pi configuration
 
 enable in the pi configuration i2c communication
