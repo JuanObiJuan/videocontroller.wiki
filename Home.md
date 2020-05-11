@@ -20,6 +20,10 @@ Python Disco Qt
 
 `sudo apt-get install python-pyqt5`
 
+Python urllib
+
+`sudo apt-get install python-urllib3`
+
 #pi configuration
 
 enable in the pi configuration i2c communication
