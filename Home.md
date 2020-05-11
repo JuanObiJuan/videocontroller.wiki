@@ -13,6 +13,7 @@ Python bus control
 `sudo pip install smbus2`
 
 Python bindings
+
 `pip install python-vlc`
 
 #pi configuration
