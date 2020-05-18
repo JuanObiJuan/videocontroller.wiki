@@ -24,6 +24,11 @@ Python urllib
 
 `sudo apt-get install python-urllib3`
 
+Notification package
+
+`sudo apt-get install libnotify-bin notification-daemon mate-notification-daemon mate-notification-daemon-common`
+
+
 #pi configuration
 
 enable in the pi configuration i2c communication
