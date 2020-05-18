@@ -6,19 +6,19 @@ A pyhton vlc control with a sensor
 Sensor vl531lx python library from pimoroni
 https://github.com/pimoroni/vl53l1x-python
 
-`sudo pip install vl53l1x`
+`sudo pip3 install vl53l1x`
 
 Python bus control
 
-`sudo pip install smbus2`
+`sudo pip3 install smbus2`
 
 Python bindings
 
-`pip install python-vlc`
+`pip3 install python-vlc`
 
 Python Disco Qt
 
-`sudo apt-get install python-pyqt5`
+`sudo apt-get install python3-pyqt5`
 
 Python urllib
 
