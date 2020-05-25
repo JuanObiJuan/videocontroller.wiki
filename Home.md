@@ -28,6 +28,15 @@ Notification package
 
 `sudo apt-get install libnotify-bin notification-daemon mate-notification-daemon mate-notification-daemon-common`
 
+New dependency to pull from this repo
+
+`sudo apt-get install python3-git`
+
+Install the desktop ui to be able to disable screen saver
+
+`sudo apt install xscreensaver`
+
+
 
 #pi configuration
 
